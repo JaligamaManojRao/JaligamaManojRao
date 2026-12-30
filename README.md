@@ -15,7 +15,8 @@
 I build full-stack and AI apps that reach beyond the screen, from streaming a live heartbeat off an Arduino sensor to reading hand signs through a camera. My background in electronics and telecommunication helps me work across hardware and software.
 
 - 🔭 **Now building:** [Dotsign](https://github.com/JaligamaManojRao/Dotsign), which translates between ASL fingerspelling, Morse code and text
-- 🌱 **Now learning:** Generative AI, LLMs and RAG
+- 🌱 **Now learning:** Generative AI, LLMs, RAG, prompt engineering and the OpenAI API with Python
+- 🧭 **Sharpening:** REST API development, JDBC, SQL query optimisation and AWS fundamentals
 
 <img src="./assets/divider.svg" alt="" width="100%">
 
@@ -45,9 +46,7 @@ I build full-stack and AI apps that reach beyond the screen, from streaming a li
 
 ### 🤖 AI
 
-Using: `Gemini` `MediaPipe` `ONNX Runtime` `scikit-learn` `Claude Code`
-
-Learning: `Generative AI` `LLMs` `RAG` `Prompt Engineering` `OpenAI API`
+`Gemini` `MediaPipe` `ONNX Runtime` `scikit-learn` `Claude Code`
 
 ### ☁️ Cloud, testing and tools
 
@@ -56,15 +55,6 @@ Learning: `Generative AI` `LLMs` `RAG` `Prompt Engineering` `OpenAI API`
 Also: SQL and PL/SQL · REST APIs · WebSockets · Drizzle ORM · Playwright · AWS EC2, S3 and CloudWatch · MySQL Workbench · Zed
 
 <img src="./assets/divider.svg" alt="" width="100%">
-
-<h2><img src="./assets/h-next.svg" alt="What's next" height="48"></h2>
-
-| Now sharpening | Heading towards |
-|---|---|
-| REST API development | Generative AI applications |
-| JDBC integration | Retrieval-Augmented Generation (RAG) |
-| SQL query optimisation | OpenAI API with Python |
-| AWS fundamentals | Prompt engineering |
 
 <h2><img src="./assets/h-certs.svg" alt="Certificates" height="48"></h2>
 
