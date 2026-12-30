@@ -15,8 +15,8 @@
 I build full-stack and AI apps that reach beyond the screen, from streaming a live heartbeat off an Arduino sensor to reading hand signs through a camera. My background in electronics and telecommunication helps me work across hardware and software.
 
 - 🔭 **Now building:** [Dotsign](https://github.com/JaligamaManojRao/Dotsign), which translates between ASL fingerspelling, Morse code and text
-- 🌱 **Now learning:** Generative AI, LLMs, RAG, prompt engineering and the OpenAI API with Python
-- 🧭 **Sharpening:** REST API development, JDBC, SQL query optimisation and AWS fundamentals
+- 🌱 **Exploring:** LLMs, retrieval-augmented generation and on-device AI
+- 🎯 **Next up:** camera support for the Dotsign mobile app
 
 <img src="./assets/divider.svg" alt="" width="100%">
 
@@ -34,35 +34,13 @@ I build full-stack and AI apps that reach beyond the screen, from streaming a li
 
 <p align="center"><img src="./assets/ticker.svg" alt="Technologies I work with and am learning" width="75%"></p>
 
-### 🎨 Frontend
+### 🧩 How I build
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,ts,js&perline=10" alt="React, React Native, Next.js, Vite, Tailwind CSS, TypeScript, JavaScript">
-
-### 📱 Mobile and web
-
-<img src="https://skillicons.dev/icons?i=swift,apple,androidstudio,react,html,css&perline=10" alt="Swift, iOS, Android, React Native, HTML, CSS">
-
-iOS · Android · Web
-
-### ⚙️ Backend
-
-<img src="https://skillicons.dev/icons?i=java,py,nodejs,nestjs,fastapi,prisma,c&perline=10" alt="Java, Python, Node.js, NestJS, FastAPI, Prisma, C">
-
-### 🗄️ Database
-
-<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,redis&perline=10" alt="PostgreSQL, MySQL, SQLite, Redis">
-
-SQL · PL/SQL · MySQL
-
-### 🤖 AI
-
-`Gemini` `MediaPipe` `ONNX Runtime` `scikit-learn` `Claude Code`
-
-### ☁️ Cloud, testing and tools
-
-<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,githubactions,git,github,postman,vscode,jest,vitest,arduino&perline=11" alt="AWS, Docker, Kubernetes, GitHub Actions, Git, GitHub, Postman, VS Code, Jest, Vitest, Arduino">
-
-Also: REST APIs · WebSockets · Drizzle ORM · Playwright · AWS EC2, S3 and CloudWatch · MySQL Workbench · Zed
+- **On-device first:** in Dotsign, camera video stays on your device and only hand landmarks are sent
+- **Real-time:** live sensor readings and events over WebSockets
+- **Split by strength:** TypeScript apps and APIs, with Python services for AI
+- **Secure by role:** emailed sign-in codes and separate customer, staff and admin access in SwiftOS
+- **Tested and shipped:** Docker, CI, and unit and end-to-end tests
 
 <img src="./assets/divider.svg" alt="" width="100%">
 
@@ -75,4 +53,4 @@ Also: REST APIs · WebSockets · Drizzle ORM · Playwright · AWS EC2, S3 and Cl
 
 <img src="./assets/divider.svg" alt="" width="100%">
 
-<p align="center"><b>Curious learner. Happy to work solo or in a team.</b><br>Have an idea or an opening? <a href="https://www.linkedin.com/in/manojraojaligama">Let's talk.</a></p>
+<p align="center"><b>Interested in accessibility, health tech or smarter e-commerce?</b><br>I would like to hear about it. <a href="https://www.linkedin.com/in/manojraojaligama">Let's talk.</a></p>
