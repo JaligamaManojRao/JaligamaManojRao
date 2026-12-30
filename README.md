@@ -60,7 +60,7 @@ SQL · PL/SQL · MySQL
 
 ### ☁️ Cloud, testing and tools
 
-<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,githubactions,git,github,postman,vscode,jest,vitest,arduino&perline=10" alt="AWS, Docker, Kubernetes, GitHub Actions, Git, GitHub, Postman, VS Code, Jest, Vitest, Arduino">
+<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,githubactions,git,github,postman,vscode,jest,vitest,arduino&perline=11" alt="AWS, Docker, Kubernetes, GitHub Actions, Git, GitHub, Postman, VS Code, Jest, Vitest, Arduino">
 
 Also: REST APIs · WebSockets · Drizzle ORM · Playwright · AWS EC2, S3 and CloudWatch · MySQL Workbench · Zed
 
