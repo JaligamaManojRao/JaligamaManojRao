@@ -32,9 +32,17 @@ I build full-stack and AI apps that reach beyond the screen, from streaming a li
 
 <h2><img src="./assets/h-stack.svg" alt="Tech stack" height="38"></h2>
 
+<p align="center"><img src="./assets/ticker.svg" alt="Technologies I work with and am learning" width="75%"></p>
+
 ### 🎨 Frontend
 
 <img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,ts,js&perline=10" alt="React, React Native, Next.js, Vite, Tailwind CSS, TypeScript, JavaScript">
+
+### 📱 Mobile and web
+
+<img src="https://skillicons.dev/icons?i=swift,apple,androidstudio,react,html,css&perline=10" alt="Swift, iOS, Android, React Native, HTML, CSS">
+
+iOS · Android · Web
 
 ### ⚙️ Backend
 
@@ -44,15 +52,17 @@ I build full-stack and AI apps that reach beyond the screen, from streaming a li
 
 <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,redis&perline=10" alt="PostgreSQL, MySQL, SQLite, Redis">
 
+SQL · PL/SQL · MySQL
+
 ### 🤖 AI
 
 `Gemini` `MediaPipe` `ONNX Runtime` `scikit-learn` `Claude Code`
 
 ### ☁️ Cloud, testing and tools
 
-<img src="https://skillicons.dev/icons?i=aws,docker,githubactions,git,github,postman,vscode,jest,vitest,arduino&perline=10" alt="AWS, Docker, GitHub Actions, Git, GitHub, Postman, VS Code, Jest, Vitest, Arduino">
+<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,githubactions,git,github,postman,vscode,jest,vitest,arduino&perline=10" alt="AWS, Docker, Kubernetes, GitHub Actions, Git, GitHub, Postman, VS Code, Jest, Vitest, Arduino">
 
-Also: SQL and PL/SQL · REST APIs · WebSockets · Drizzle ORM · Playwright · AWS EC2, S3 and CloudWatch · MySQL Workbench · Zed
+Also: REST APIs · WebSockets · Drizzle ORM · Playwright · AWS EC2, S3 and CloudWatch · MySQL Workbench · Zed
 
 <img src="./assets/divider.svg" alt="" width="100%">
 
