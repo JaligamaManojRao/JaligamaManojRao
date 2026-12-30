@@ -34,14 +34,6 @@ I build full-stack and AI apps that reach beyond the screen, from streaming a li
 
 <p align="center"><img src="./assets/ticker.svg" alt="Technologies I work with and am learning" width="75%"></p>
 
-### 🧩 How I build
-
-- **On-device first:** in Dotsign, camera video stays on your device and only hand landmarks are sent
-- **Real-time:** live sensor readings and events over WebSockets
-- **Split by strength:** TypeScript apps and APIs, with Python services for AI
-- **Secure by role:** emailed sign-in codes and separate customer, staff and admin access in SwiftOS
-- **Tested and shipped:** Docker, CI, and unit and end-to-end tests
-
 <img src="./assets/divider.svg" alt="" width="100%">
 
 <h2><img src="./assets/h-certs.svg" alt="Certificates" height="38"></h2>
