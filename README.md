@@ -22,11 +22,11 @@ I build full-stack and AI apps that reach beyond the screen, from streaming a li
 
 <h2><img src="./assets/h-projects.svg" alt="Featured projects" height="38"></h2>
 
-<p align="center"><a href="https://github.com/JaligamaManojRao/Dotsign"><img src="./assets/p-dotsign.svg" alt="Dotsign: translates between ASL fingerspelling, Morse code and text. TypeScript, React, NestJS, MediaPipe, Python, PostgreSQL." width="100%"></a></p>
+<p align="center"><a href="https://github.com/JaligamaManojRao/Dotsign"><picture><source media="(max-width: 600px)" srcset="./assets/p-dotsign-narrow.svg"><img src="./assets/p-dotsign.svg" alt="Dotsign: translates between ASL fingerspelling, Morse code and text. TypeScript, React, NestJS, MediaPipe, Python, PostgreSQL." width="100%"></picture></a></p>
 
-<p align="center"><a href="https://github.com/JaligamaManojRao/MusicTherapy"><img src="./assets/p-music.svg" alt="Personalized Music Intervention: team project that reads vital signs and plays music to match. React Native, FastAPI, MySQL, WebSockets, Arduino." width="100%"></a></p>
+<p align="center"><a href="https://github.com/JaligamaManojRao/MusicTherapy"><picture><source media="(max-width: 600px)" srcset="./assets/p-music-narrow.svg"><img src="./assets/p-music.svg" alt="Personalized Music Intervention: team project that reads vital signs and plays music to match. React Native, FastAPI, MySQL, WebSockets, Arduino." width="100%"></picture></a></p>
 
-<p align="center"><a href="https://github.com/JaligamaManojRao/SwiftOS_SmartReturnOS"><img src="./assets/p-swiftos.svg" alt="SwiftOS: exchange-first returns portal, working prototype. Next.js, TypeScript, Tailwind CSS, PostgreSQL." width="100%"></a></p>
+<p align="center"><a href="https://github.com/JaligamaManojRao/SwiftOS_SmartReturnOS"><picture><source media="(max-width: 600px)" srcset="./assets/p-swiftos-narrow.svg"><img src="./assets/p-swiftos.svg" alt="SwiftOS: exchange-first returns portal, working prototype. Next.js, TypeScript, Tailwind CSS, PostgreSQL." width="100%"></picture></a></p>
 
 <img src="./assets/divider.svg" alt="" width="100%">
 
