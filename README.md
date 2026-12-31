@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="Manoj Rao Jaligama: Forward Deployed Engineer from Mumbai" width="75%">
+  <img src="./assets/banner.svg" alt="Manoj Rao Jaligama: Forward Deployed Engineer from Mumbai" width="100%">
 </p>
 
 <p align="center">
@@ -22,17 +22,17 @@ I build full-stack and AI apps that reach beyond the screen, from streaming a li
 
 <h2><img src="./assets/h-projects.svg" alt="Featured projects" height="38"></h2>
 
-<p align="center"><a href="https://github.com/JaligamaManojRao/Dotsign"><img src="./assets/p-dotsign.svg" alt="Dotsign: translates between ASL fingerspelling, Morse code and text. TypeScript, React, NestJS, MediaPipe, Python, PostgreSQL." width="75%"></a></p>
+<p align="center"><a href="https://github.com/JaligamaManojRao/Dotsign"><img src="./assets/p-dotsign.svg" alt="Dotsign: translates between ASL fingerspelling, Morse code and text. TypeScript, React, NestJS, MediaPipe, Python, PostgreSQL." width="100%"></a></p>
 
-<p align="center"><a href="https://github.com/JaligamaManojRao/MusicTherapy"><img src="./assets/p-music.svg" alt="Personalized Music Intervention: team project that reads vital signs and plays music to match. React Native, FastAPI, MySQL, WebSockets, Arduino." width="75%"></a></p>
+<p align="center"><a href="https://github.com/JaligamaManojRao/MusicTherapy"><img src="./assets/p-music.svg" alt="Personalized Music Intervention: team project that reads vital signs and plays music to match. React Native, FastAPI, MySQL, WebSockets, Arduino." width="100%"></a></p>
 
-<p align="center"><a href="https://github.com/JaligamaManojRao/SwiftOS_SmartReturnOS"><img src="./assets/p-swiftos.svg" alt="SwiftOS: exchange-first returns portal, working prototype. Next.js, TypeScript, Tailwind CSS, PostgreSQL." width="75%"></a></p>
+<p align="center"><a href="https://github.com/JaligamaManojRao/SwiftOS_SmartReturnOS"><img src="./assets/p-swiftos.svg" alt="SwiftOS: exchange-first returns portal, working prototype. Next.js, TypeScript, Tailwind CSS, PostgreSQL." width="100%"></a></p>
 
 <img src="./assets/divider.svg" alt="" width="100%">
 
 <h2><img src="./assets/h-stack.svg" alt="Tech stack" height="38"></h2>
 
-<p align="center"><img src="./assets/ticker.svg" alt="Technologies I work with and am learning" width="75%"></p>
+<p align="center"><img src="./assets/ticker.svg" alt="Technologies I work with and am learning" width="100%"></p>
 
 <img src="./assets/divider.svg" alt="" width="100%">
 
