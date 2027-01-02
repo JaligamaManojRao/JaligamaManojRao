@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="Manoj Rao Jaligama: Forward Deployed Engineer from Mumbai" width="100%">
+  <picture><source media="(max-width: 600px)" srcset="./assets/banner-narrow.svg"><img src="./assets/banner.svg" alt="Manoj Rao Jaligama: Forward Deployed Engineer from Mumbai" width="100%"></picture>
 </p>
 
 <p align="center">
@@ -32,7 +32,7 @@ I build full-stack and AI apps that reach beyond the screen, from streaming a li
 
 <h2><img src="./assets/h-stack.svg" alt="Tech stack" height="38"></h2>
 
-<p align="center"><img src="./assets/ticker.svg" alt="Technologies I work with and am learning" width="100%"></p>
+<p align="center"><picture><source media="(max-width: 600px)" srcset="./assets/ticker-narrow.svg"><img src="./assets/ticker.svg" alt="Technologies I work with and am learning" width="100%"></picture></p>
 
 <img src="./assets/divider.svg" alt="" width="100%">
 
